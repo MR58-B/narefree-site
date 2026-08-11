@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services | Narefree Electromechanical</title>
+<meta name="description" content="Narefree Electromechanical — power, HVAC, plumbing and automation engineering solutions." />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .search-wrap{max-width:600px;margin:0 auto 30px;position:relative;}
+  .search-wrap input{padding:14px 20px 14px 48px;border-radius:50px;border:2px solid #eee;width:100%;font-size:16px;transition:.3s;}
+  .search-wrap input:focus{outline:none;border-color:#ffb400;box-shadow:0 0 0 4px rgba(255,180,0,.15);}
+  .search-wrap i{position:absolute;left:20px;top:50%;transform:translateY(-50%);color:#999;}
+  .title{
+    font-size: 3rem;
+    font-family: 'Poppins',sans-serif;
+    font-weight: 700;
+    color: #0d3b66;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+}
+.title::after{
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background: #ff6b00;
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+.sub-topic{
+    font-size: 1.8rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #fff;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    padding: 12px 25px;
+    background: #2a6592;
+    border-radius: 8px;
+    border-left: 8px solid #ffb400;
+    display: block;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+@media (max-width: 768px) {
+    .title{ font-size: 2.2rem; }
+    .sub-topic{ font-size: 1.6rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top nf-nav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/narefree-logo.jpg" alt="Avatar Logo" style="width:40px;" class="rounded-pill"> 
+    </a>
+    <a class="navbar-brand fw-black" href="index.html"><span class="nf-logo">NARE</span>FREE</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="page-banner text-white text-center d-flex align-items-center">
+  <div class="container"><h1 data-aos="zoom-in" class="display-3 fw-black">Our Services</h1>
+  <p data-aos="fade-up" class="lead">Comprehensive electromechanical engineering</p></div>
+</section>
+
+<section class="py-5 service-page">
+  <div class="container">
+    <div class="search-wrap" data-aos="fade-up">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" id="serviceSearch" placeholder="Search services...">
+    </div>
+
+    <div class="row g-4" id="servicesGrid">
+      <h1 class="title">Electrical</h1>
+      <br>
+      <h2 class="sub-topic">Solar Solutions</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/panel install.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Solar Panel</h4>
+          <p class="card-text">Solar panel Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/panel support.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Solar Panel Support</h4>
+          <p class="card-text">Solar panel support Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/lithium-ion solar battery.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Lithium Ion Battery</h4>
+          <p class="card-text">Lithium Ion Solar Battery Installation and replacement.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/solar inverter.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Low Frequency Inverter</h4>
+          <p class="card-text">Solar Low Frequency Inverter Installation and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/high frequency inverter.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">High Frequency Inverter</h4>
+          <p class="card-text">High Frequency Inverter Installation, replacement and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h2 class="sub-topic">LV panel board</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/consumer control unit1.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Consumer Control Unit</h4>
+          <p class="card-text">Consumer Control Unit Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/switch gear.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Distribution board</h4>
+          <p class="card-text">Distribution board Installation and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/lv panel original.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Low Voltage Panel</h4>
+          <p class="card-text">Low Voltage Panel Installation and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/sub distribution board.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Sub-distribution-boards</h4>
+          <p class="card-text">Sub-boards Installation and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/MCP.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Motor control panel</h4>
+          <p class="card-text">Motor controls Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/semens HV sub station panel.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title"> HV Sub Station Panel</h4>
+          <p class="card-text"> HV Sub Station Panel Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h2 class="sub-topic">Security</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/biometric device.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Biometrics</h4>
+          <p class="card-text">Biometrics Installation and replacement.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images\cctv camera inst.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">CCTV Cameras</h4>
+          <p class="card-text">CCTV camera Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/e-fence.jpeg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Electric Fence</h4>
+          <p class="card-text">Electric Fence Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h2 class="sub-topic"> DC and DataSystems circuits</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/fire alarm system.jpeg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Fire Alarm System</h4>
+          <p class="card-text">Fire Alarm System Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/dali lighting control system.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Dali Lighting Control System</h4>
+          <p class="card-text">Dali Lighting Control System Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/data server.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Data Networking System</h4>
+          <p class="card-text"> Data Networking System Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h2 class="sub-topic">Cable Management</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/tray-cable.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Tray-Cables</h4>
+          <p class="card-text">Tray-Cable Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/ladder cable tray1.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Ladder Tray Cable Supporter</h4>
+          <p class="card-text">Ladder Tray Cable Supporter Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/ladder cable tray.jpg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Ladder Cable Tray</h4>
+          <p class="card-text">Ladder Cable Tray Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h1 class="title">Mechanical</h1>
+      <h2 class="sub-topic">Automation</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/SCADA.jpeg" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">SCADA</h4>
+          <p class="card-text">SCADA System set up.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/plc automation1.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">PLC</h4>
+          <p class="card-text">PLC set up and Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/smart build system.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Smart Building Control and robotic system</h4>
+          <p class="card-text">Smart building control system set up and Installation.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <h2 class="sub-topic">Pump and HVAC Systems</h2>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/mech system.webp" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">Pump</h4>
+          <p class="card-text">Pump Installation and repairs.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images\OIP (16).webp" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">HVAC</h4>
+          <p class="card-text">Heat ventilation system Installation and maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+      <div class="col-md-6 col-lg-4 service-item" data-aos="fade-up"><div class="service-card h-100"><div class="card" style="width:100%;height:450px;">
+        <img class="card-img-top" src="images/AC2.png" style="height:220px;object-fit:cover;" alt="">
+        <div class="card-body"><h4 class="card-title">HVAC</h4>
+          <p class="card-text">Air Conditioning maintenance.</p>
+          <a href="contact.html" class="btn btn-primary">Contact</a></div>
+      </div></div></div>
+
+    </div>
+  </div>
+</section>
+
+<br>
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column company-info">
+      <h3 class="footer-logo">Electromechanical<span>Solutions</span></h3>
+      <p>Providing precision engineering and innovative electromechanical solutions. We empower industries through excellence and reliability.</p>
+      <div class="social-links">
+        <a href="https://x.com/narefree"><ion-icon name="logo-x"></ion-icon></a>
+        <a href="https://instagram.com/narefree"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://facebook.com/Nare Victor"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://tiktok.com/narefree"><ion-icon name="logo-tiktok"></ion-icon></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="js/main.js"></script>
+<script>
+  AOS.init({ duration: 1000, once: true });
+</script>
+</body>
+</html>
